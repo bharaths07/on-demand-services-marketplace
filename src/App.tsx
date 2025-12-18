@@ -8,7 +8,7 @@ import { SignInPage } from "./SignInPage";
 import { ProfileCompletionWizard } from "./ProfileCompletionWizard";
 import { LandingPage } from "./LandingPage";
 import { AppLayout } from "./AppLayout";
-import { PublicLayout } from "./PublicLayout";
+import { PublicLayout } from "./PublicLayout"; // Ensure the file 'PublicLayout.tsx' exists in the same directory
 import { useState } from "react";
 
 function App() {
